@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Global OSINT Monitor",
+  title: "IntelForge",
   description: "Open-source intelligence monitoring platform for global events",
 };
 
